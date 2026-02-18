@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Doctor Recommendation</title>
+</head>
+<body>
+
+    <h2>🥗 Food Health Analyzer</h2>
+
+    <form method="POST">
+        <input type="text" name="foods" placeholder="Enter foods (apple, shrimp, banana)" size="50">
+        <button type="submit">Analyze</button>
+    </form>
+
+    {% if results %}
+        <h3>🔹 Doctor Recommendation Report:</h3>
+        {% for food, advice in results.items() %}
+            <p><strong>{{ food.capitalize() }}</strong></p>
+            <ul>
+                {% for item in advice %}
+                    <li>{{ item }}</li>
+                {% endfor %}
+            </ul>
+        {% endfor %}
+    {% endif %}
+
+</body>
+</html>
+
+
+
+
+🥦 Vegetables
+
+Asparagus
+Bell Pepper
+Broccoli
+Carrot
+Cauliflower
+Celery
+Cucumber
+Green (Snap) Beans
+Green Cabbage
+Green Onion
+Iceberg Lettuce
+Leaf Lettuce
+Mushrooms
+Onion
+Potato
+Radishes
+Summer Squash
+Sweet Corn
+Sweet Potato
+Tomato
+
+🍎 Fruits
+
+Apple
+Avocado
+Banana
+Cantaloupe
+Grapefruit
+Grapes
+Honeydew Melon
+Kiwifruit
+Lemon
+Lime
+Nectarine
+Orange
+Peach
+Pear
+Pineapple
+Plums
+Strawberries
+Sweet Cherries
+Tangerine
+Watermelon
+
+🐟 Seafood
+
+Blue Crab
+Catfish
+Clams
+Cod
+Flounder / Sole
+Haddock
+Halibut
+Lobster
+Ocean Perch
+Orange Roughy
+Oysters
+Pollock
+Rainbow Trout
+Rockfish
+Salmon (Atlantic/Coho/Sockeye/Chinook)
+Salmon (Chum/Pink)
+Scallops
+Shrimp
+Swordfish
+Tilapia
+Tuna

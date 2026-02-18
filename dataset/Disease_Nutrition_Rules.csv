@@ -1,0 +1,9 @@
+Disease,Max_Calories_kcal,Min_Protein_g,Max_Protein_g,Max_Sugar_g,Max_Sodium_mg,Max_SaturatedFat_g,Max_TotalFat_g,Min_Fiber_g,Max_Potassium_mg,Iron_Requirement_mg,Special_Notes
+Diabetes,2000,60,120,25,2300,20,70,25,4700,18,"Limit refined carbs, prioritize low GI foods"
+High Cholesterol,2000,60,110,30,2300,13,60,25,4700,18,"Saturated fat <7% of calories, avoid trans fats"
+Gastric (GERD),1900,55,100,35,2300,15,60,20,4700,18,"Avoid spicy, acidic foods, reduce fatty meals"
+Chronic Kidney Disease,1800,40,60,30,1500,15,60,20,2000,8,"Restrict protein, sodium, potassium"
+Anemia,2200,65,120,35,2300,20,70,25,4700,18,Increase iron-rich foods and vitamin C
+High Blood Pressure,2000,60,110,30,1500,15,65,25,4700,18,"DASH diet, sodium <1500 mg preferred"
+Obesity,1600,70,130,25,2000,15,50,30,4700,18,"Calorie deficit, high fiber, moderate protein"
+Hypothyroidism,2000,60,110,30,2300,20,70,25,4700,18,Ensure iodine & selenium adequacy
